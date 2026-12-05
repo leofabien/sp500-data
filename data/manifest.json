@@ -1,7 +1,7 @@
 {
   "constituents": {
-    "changes_error": "ValueError('changes table not found')",
-    "generated_at_utc": "2026-12-05T17:05:49Z",
+    "changes_error": "ImportError('`Import html5lib` failed.  Use pip, conda, or your preferred package management tool to install the html5lib package.')",
+    "generated_at_utc": "2026-12-05T21:28:15Z",
     "n_changes": 0,
     "n_constituents": 503,
     "n_sectors": 11,
@@ -9,7 +9,7 @@
     "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
   },
   "fred": {
-    "generated_at_utc": "2026-12-05T17:13:49Z",
+    "generated_at_utc": "2026-12-05T21:36:02Z",
     "last_obs": {
       "BAA10Y": "2026-12-03",
       "SAHMREALTIME": "2026-11-01",
@@ -50,17 +50,17 @@
     },
     "earliest_filed": "2009-04-15",
     "failed_tickers": [],
-    "generated_at_utc": "2026-12-05T17:13:47Z",
+    "generated_at_utc": "2026-12-05T21:35:58Z",
     "latest_filed": "2026-12-04",
     "n_rows": 1230670,
     "n_tickers_ok": 503,
     "source": "SEC EDGAR XBRL companyfacts API"
   },
-  "last_updated_utc": "2026-12-05T17:13:49Z",
+  "last_updated_utc": "2026-12-05T21:36:02Z",
   "prices": {
     "failed_tickers": [],
     "first_date": "2013-01-02",
-    "generated_at_utc": "2026-12-05T17:10:22Z",
+    "generated_at_utc": "2026-12-05T21:32:03Z",
     "last_date": "2026-12-04",
     "n_dates": 3503,
     "n_split_events": 1507,
