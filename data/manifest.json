@@ -1,0 +1,59 @@
+{
+  "constituents": {
+    "changes_error": "ValueError('changes table not found')",
+    "generated_at_utc": "2026-12-05T05:40:43Z",
+    "n_changes": 0,
+    "n_constituents": 503,
+    "n_sectors": 11,
+    "oldest_change": null,
+    "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+  },
+  "fundamentals": {
+    "coverage_by_concept": {
+      "Assets": 503,
+      "CashAndCashEquivalentsAtCarryingValue": 488,
+      "CommonStockSharesOutstanding": 396,
+      "CostOfGoodsAndServicesSold": 264,
+      "CostOfRevenue": 139,
+      "DebtCurrent": 182,
+      "EntityCommonStockSharesOutstanding": 473,
+      "GrossProfit": 258,
+      "Liabilities": 375,
+      "LongTermDebt": 428,
+      "LongTermDebtCurrent": 338,
+      "LongTermDebtNoncurrent": 350,
+      "NetCashProvidedByUsedInOperatingActivities": 502,
+      "NetIncomeLoss": 498,
+      "OperatingIncomeLoss": 420,
+      "PaymentsToAcquirePropertyPlantAndEquipment": 398,
+      "ProfitLoss": 405,
+      "RevenueFromContractWithCustomerExcludingAssessedTax": 361,
+      "RevenueFromContractWithCustomerIncludingAssessedTax": 97,
+      "Revenues": 401,
+      "SalesRevenueNet": 228,
+      "StockholdersEquity": 496,
+      "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest": 397,
+      "WeightedAverageNumberOfDilutedSharesOutstanding": 496
+    },
+    "earliest_filed": "2009-04-15",
+    "failed_tickers": [],
+    "generated_at_utc": "2026-12-05T05:48:40Z",
+    "latest_filed": "2026-12-04",
+    "n_rows": 1229366,
+    "n_tickers_ok": 503,
+    "source": "SEC EDGAR XBRL companyfacts API"
+  },
+  "last_updated_utc": "2026-12-05T05:48:40Z",
+  "prices": {
+    "failed_tickers": [],
+    "first_date": "2013-01-02",
+    "generated_at_utc": "2026-12-05T05:45:14Z",
+    "last_date": "2026-12-04",
+    "n_dates": 3503,
+    "n_split_events": 1507,
+    "n_tickers_ok": 505,
+    "n_tickers_requested": 505,
+    "source": "Yahoo Finance via yfinance",
+    "start": "2013-01-01"
+  }
+}
