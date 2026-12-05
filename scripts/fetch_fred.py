@@ -9,6 +9,7 @@ from __future__ import annotations
 
 from io import StringIO
 
+import os
 import time
 
 import pandas as pd
@@ -17,6 +18,9 @@ import requests
 from common import DATA, WEB_UA, update_manifest
 
 URL = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}&cosd=2010-01-01"
+API = ("https://api.stlouisfed.org/fred/series/observations?series_id={sid}&api_key={key}"
+       "&file_type=json&observation_start=2010-01-01")
+API_KEY = os.environ.get("FRED_API_KEY", "")  # GitHub secret, never stored in the code
 DAILY = ["T10Y3M", "BAA10Y", "SP500"]
 MONTHLY = ["SAHMREALTIME"]
 
@@ -25,7 +29,17 @@ BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHT
               "Chrome/124.0 Safari/537.36")
 
 
+def fetch_api(sid: str) -> pd.Series:
+    r = requests.get(API.format(sid=sid, key=API_KEY), timeout=(15, 120))
+    r.raise_for_status()
+    obs = r.json()["observations"]
+    s = pd.Series({pd.Timestamp(o["date"]): pd.to_numeric(o["value"], errors="coerce") for o in obs}, name=sid)
+    return s.dropna()
+
+
 def fetch(sid: str) -> pd.Series:
+    if API_KEY:
+        return fetch_api(sid)
     last = None
     for attempt in range(3):
         try:
@@ -53,7 +67,7 @@ def main() -> None:
     daily.to_csv(DATA / "fred_daily.csv", float_format="%.4f")
     monthly.to_csv(DATA / "fred_monthly.csv", float_format="%.4f")
     update_manifest("fred", {
-        "source": "https://fred.stlouisfed.org (fredgraph CSV)",
+        "source": "FRED API" if API_KEY else "https://fred.stlouisfed.org (fredgraph CSV)",
         "last_obs": {c: str(daily[c].dropna().index.max().date()) for c in DAILY}
                     | {c: str(monthly[c].dropna().index.max().date()) for c in MONTHLY},
         "n_daily": int(len(daily)), "n_monthly": int(len(monthly)),
