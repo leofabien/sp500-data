@@ -1,7 +1,7 @@
 {
   "constituents": {
     "changes_error": "ValueError('changes table not found')",
-    "generated_at_utc": "2026-12-05T05:40:43Z",
+    "generated_at_utc": "2026-12-05T06:25:12Z",
     "n_changes": 0,
     "n_constituents": 503,
     "n_sectors": 11,
@@ -30,6 +30,7 @@
       "RevenueFromContractWithCustomerExcludingAssessedTax": 361,
       "RevenueFromContractWithCustomerIncludingAssessedTax": 97,
       "Revenues": 401,
+      "RevenuesNetOfInterestExpense": 10,
       "SalesRevenueNet": 228,
       "StockholdersEquity": 496,
       "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest": 397,
@@ -37,17 +38,17 @@
     },
     "earliest_filed": "2009-04-15",
     "failed_tickers": [],
-    "generated_at_utc": "2026-12-05T05:48:40Z",
+    "generated_at_utc": "2026-12-05T06:33:27Z",
     "latest_filed": "2026-12-04",
-    "n_rows": 1229366,
+    "n_rows": 1230670,
     "n_tickers_ok": 503,
     "source": "SEC EDGAR XBRL companyfacts API"
   },
-  "last_updated_utc": "2026-12-05T05:48:40Z",
+  "last_updated_utc": "2026-12-05T06:33:27Z",
   "prices": {
     "failed_tickers": [],
     "first_date": "2013-01-02",
-    "generated_at_utc": "2026-12-05T05:45:14Z",
+    "generated_at_utc": "2026-12-05T06:30:23Z",
     "last_date": "2026-12-04",
     "n_dates": 3503,
     "n_split_events": 1507,
