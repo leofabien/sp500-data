@@ -1,7 +1,7 @@
 {
   "constituents": {
     "changes_error": null,
-    "generated_at_utc": "2026-12-05T21:37:38Z",
+    "generated_at_utc": "2026-12-05T22:36:46Z",
     "n_changes": 414,
     "n_constituents": 503,
     "n_sectors": 11,
@@ -9,7 +9,7 @@
     "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
   },
   "fred": {
-    "generated_at_utc": "2026-12-05T21:54:29Z",
+    "generated_at_utc": "2026-12-05T22:52:06Z",
     "last_obs": {
       "BAA10Y": "2026-12-03",
       "SAHMREALTIME": "2026-11-01",
@@ -32,35 +32,56 @@
       "GrossProfit": 258,
       "Liabilities": 375,
       "LongTermDebt": 428,
-      "LongTermDebtCurrent": 338,
-      "LongTermDebtNoncurrent": 350,
+      "LongTermDebtCurrent": 339,
+      "LongTermDebtNoncurrent": 351,
       "NetCashProvidedByUsedInOperatingActivities": 502,
       "NetIncomeLoss": 498,
+      "NetIncomeLossAvailableToCommonStockholdersBasic": 307,
       "OperatingIncomeLoss": 420,
       "PaymentsToAcquirePropertyPlantAndEquipment": 398,
       "ProfitLoss": 405,
-      "RevenueFromContractWithCustomerExcludingAssessedTax": 361,
+      "RevenueFromContractWithCustomerExcludingAssessedTax": 362,
       "RevenueFromContractWithCustomerIncludingAssessedTax": 97,
       "Revenues": 401,
       "RevenuesNetOfInterestExpense": 10,
       "SalesRevenueNet": 228,
       "StockholdersEquity": 496,
       "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest": 397,
-      "WeightedAverageNumberOfDilutedSharesOutstanding": 496
+      "WeightedAverageNumberOfDilutedSharesOutstanding": 497
     },
     "earliest_filed": "2009-04-15",
     "failed_tickers": [],
-    "generated_at_utc": "2026-12-05T21:45:41Z",
+    "generated_at_utc": "2026-12-05T22:44:22Z",
     "latest_filed": "2026-12-04",
-    "n_rows": 1230670,
+    "n_rows": 1273860,
     "n_tickers_ok": 503,
+    "predecessor_ciks": {
+      "XOM": [
+        "0000034088"
+      ]
+    },
+    "short_history_tickers": [
+      "BG",
+      "BLK",
+      "FDXF",
+      "FERG",
+      "GEV",
+      "HONA",
+      "Q",
+      "RDDT",
+      "SKYD",
+      "SNDK",
+      "SOLV",
+      "SW",
+      "VYLR"
+    ],
     "source": "SEC EDGAR XBRL companyfacts API"
   },
-  "last_updated_utc": "2026-12-05T21:54:29Z",
+  "last_updated_utc": "2026-12-05T22:52:06Z",
   "prices": {
     "failed_tickers": [],
     "first_date": "2013-01-02",
-    "generated_at_utc": "2026-12-05T21:42:15Z",
+    "generated_at_utc": "2026-12-05T22:41:13Z",
     "last_date": "2026-12-04",
     "n_dates": 3503,
     "n_split_events": 1507,
@@ -70,7 +91,7 @@
     "start": "2013-01-01"
   },
   "removed": {
-    "generated_at_utc": "2026-12-05T21:54:27Z",
+    "generated_at_utc": "2026-12-05T22:52:04Z",
     "n_removed": 259,
     "since": "2014-01-01",
     "with_both": 108,
