@@ -1,15 +1,15 @@
 {
   "constituents": {
-    "changes_error": "ImportError('`Import html5lib` failed.  Use pip, conda, or your preferred package management tool to install the html5lib package.')",
-    "generated_at_utc": "2026-12-05T21:28:15Z",
-    "n_changes": 0,
+    "changes_error": null,
+    "generated_at_utc": "2026-12-05T21:37:38Z",
+    "n_changes": 414,
     "n_constituents": 503,
     "n_sectors": 11,
-    "oldest_change": null,
+    "oldest_change": "1976-07-01",
     "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
   },
   "fred": {
-    "generated_at_utc": "2026-12-05T21:36:02Z",
+    "generated_at_utc": "2026-12-05T21:54:29Z",
     "last_obs": {
       "BAA10Y": "2026-12-03",
       "SAHMREALTIME": "2026-11-01",
@@ -50,17 +50,17 @@
     },
     "earliest_filed": "2009-04-15",
     "failed_tickers": [],
-    "generated_at_utc": "2026-12-05T21:35:58Z",
+    "generated_at_utc": "2026-12-05T21:45:41Z",
     "latest_filed": "2026-12-04",
     "n_rows": 1230670,
     "n_tickers_ok": 503,
     "source": "SEC EDGAR XBRL companyfacts API"
   },
-  "last_updated_utc": "2026-12-05T21:36:02Z",
+  "last_updated_utc": "2026-12-05T21:54:29Z",
   "prices": {
     "failed_tickers": [],
     "first_date": "2013-01-02",
-    "generated_at_utc": "2026-12-05T21:32:03Z",
+    "generated_at_utc": "2026-12-05T21:42:15Z",
     "last_date": "2026-12-04",
     "n_dates": 3503,
     "n_split_events": 1507,
@@ -68,5 +68,14 @@
     "n_tickers_requested": 505,
     "source": "Yahoo Finance via yfinance",
     "start": "2013-01-01"
+  },
+  "removed": {
+    "generated_at_utc": "2026-12-05T21:54:27Z",
+    "n_removed": 259,
+    "since": "2014-01-01",
+    "with_both": 108,
+    "with_cik": 108,
+    "with_fundamentals": 108,
+    "with_prices": 117
   }
 }
