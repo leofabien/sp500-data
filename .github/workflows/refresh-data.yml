@@ -37,6 +37,13 @@ jobs:
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
         run: python scripts/fetch_fundamentals.py
 
+      - name: Removed constituents (survivorship)
+        continue-on-error: true   # never block the main data
+        timeout-minutes: 25
+        env:
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+        run: python -u scripts/fetch_removed.py
+
       - name: Macro history (FRED)
         continue-on-error: true   # never block prices/SEC; the previous FRED files are kept
         timeout-minutes: 10

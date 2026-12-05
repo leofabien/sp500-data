@@ -39,11 +39,15 @@ def main() -> None:
     n_changes, oldest, chg_error = 0, None, None
     try:
         chg = None
-        for t in tables[1:]:
-            flat = " ".join(" ".join(map(str, c)) if isinstance(c, tuple) else str(c) for c in t.columns).lower()
-            if "added" in flat and "removed" in flat and t.shape[1] >= 5:
-                chg = t.copy()
-                break
+        try:  # the change log is the table with id="changes" on the Wikipedia page
+            chg = pd.read_html(StringIO(html), attrs={"id": "changes"})[0]
+        except ValueError:
+            for t in tables[1:]:
+                flat = " ".join(" ".join(map(str, c)) if isinstance(c, tuple) else str(c) for c in t.columns).lower()
+                if ("added" in flat or "addition" in flat) and ("removed" in flat or "removal" in flat):
+                    chg = t.copy()
+                    break
+        print("tables found:", [list(map(str, t.columns))[:6] for t in tables[:4]])
         if chg is None:
             raise ValueError("changes table not found")
         print("changes table columns:", list(chg.columns))
