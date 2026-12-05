@@ -35,36 +35,38 @@ def main() -> None:
         raise SystemExit(f"Unexpected constituent count: {len(cons)}")
     cons.to_csv(DATA / "constituents.csv", index=False)
 
-    chg = tables[1].copy()
-    chg.columns = ["_".join(dict.fromkeys(str(c) for c in col)) if isinstance(col, tuple) else str(col)
-                   for col in chg.columns]
-    rename = {}
-    for c in chg.columns:
-        lc = c.lower()
-        if "date" in lc:
-            rename[c] = "effective_date"
-        elif lc.startswith("added") and "ticker" in lc:
-            rename[c] = "added_ticker"
-        elif lc.startswith("added"):
-            rename[c] = "added_name"
-        elif lc.startswith("removed") and "ticker" in lc:
-            rename[c] = "removed_ticker"
-        elif lc.startswith("removed"):
-            rename[c] = "removed_name"
-        elif "reason" in lc:
-            rename[c] = "reason"
-    chg = chg.rename(columns=rename)
-    chg["effective_date"] = pd.to_datetime(chg["effective_date"], errors="coerce").dt.date
-    chg.to_csv(DATA / "constituent_changes.csv", index=False)
+    # Historical changes: secondary table (survivorship analysis) - never blocks the pipeline.
+    n_changes, oldest, chg_error = 0, None, None
+    try:
+        chg = None
+        for t in tables[1:]:
+            flat = " ".join(" ".join(map(str, c)) if isinstance(c, tuple) else str(c) for c in t.columns).lower()
+            if "added" in flat and "removed" in flat and t.shape[1] >= 5:
+                chg = t.copy()
+                break
+        if chg is None:
+            raise ValueError("changes table not found")
+        print("changes table columns:", list(chg.columns))
+        # Wikipedia layout: Date | Added ticker | Added security | Removed ticker | Removed security | Reason
+        names = ["effective_date", "added_ticker", "added_name", "removed_ticker", "removed_name", "reason"]
+        chg = chg.iloc[:, :len(names)]
+        chg.columns = names[:chg.shape[1]]
+        chg["effective_date"] = pd.to_datetime(chg["effective_date"], errors="coerce").dt.date
+        chg.to_csv(DATA / "constituent_changes.csv", index=False)
+        n_changes, oldest = int(len(chg)), str(chg["effective_date"].min())
+    except Exception as exc:
+        chg_error = repr(exc)
+        print(f"WARNING changes table: {chg_error}")
 
     update_manifest("constituents", {
         "source": URL,
         "n_constituents": int(len(cons)),
         "n_sectors": int(cons["sector"].nunique()),
-        "n_changes": int(len(chg)),
-        "oldest_change": str(chg["effective_date"].min()),
+        "n_changes": n_changes,
+        "oldest_change": oldest,
+        "changes_error": chg_error,
     })
-    print(f"constituents: {len(cons)} | changes: {len(chg)}")
+    print(f"constituents: {len(cons)} | changes: {n_changes}")
 
 
 if __name__ == "__main__":
