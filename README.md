@@ -14,6 +14,8 @@ A GitHub Actions workflow (`.github/workflows/refresh-data.yml`) runs every week
 | `prices_close.csv.gz` | Yahoo Finance (yfinance) | Daily close adjusted for splits only |
 | `splits.csv` | Yahoo Finance (yfinance) | Split events (to rebuild raw prices for point-in-time market cap) |
 | `fundamentals_long.csv.gz` | SEC EDGAR XBRL companyfacts | Accounting facts with period and **filing date** (point-in-time) |
+| `fred_daily.csv` | FRED (public CSV) | T10Y3M, BAA10Y, SP500 daily since 2010 (cross-checked live by the FRED MCP connector) |
+| `fred_monthly.csv` | FRED (public CSV) | SAHMREALTIME monthly since 2010 |
 | `manifest.json` | pipeline | Timestamps, coverage, failed tickers (read by the verification step) |
 
 No API key is used. SEC requests carry a descriptive User-Agent (repo variable `SEC_USER_AGENT`).

@@ -37,6 +37,9 @@ jobs:
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
         run: python scripts/fetch_fundamentals.py
 
+      - name: Macro history (FRED)
+        run: python scripts/fetch_fred.py
+
       - name: Commit data
         run: |
           git config user.name "github-actions[bot]"

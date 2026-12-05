@@ -1,0 +1,48 @@
+"""Step 4 - FRED history (public fredgraph CSV endpoint, no API key).
+
+Outputs
+- data/fred_daily.csv   : date, T10Y3M, BAA10Y, SP500   (daily, since 2010)
+- data/fred_monthly.csv : date, SAHMREALTIME            (monthly, since 2010)
+The Claude plugin cross-checks the most recent values against the FRED MCP connector.
+"""
+from __future__ import annotations
+
+from io import StringIO
+
+import pandas as pd
+import requests
+
+from common import DATA, WEB_UA, update_manifest
+
+URL = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}&cosd=2010-01-01"
+DAILY = ["T10Y3M", "BAA10Y", "SP500"]
+MONTHLY = ["SAHMREALTIME"]
+
+
+def fetch(sid: str) -> pd.Series:
+    r = requests.get(URL.format(sid=sid), headers={"User-Agent": WEB_UA}, timeout=60)
+    r.raise_for_status()
+    df = pd.read_csv(StringIO(r.text))
+    date_col = df.columns[0]
+    s = pd.to_numeric(df[sid], errors="coerce")  # FRED uses "." or "" for missing days
+    s.index = pd.to_datetime(df[date_col])
+    return s.dropna().rename(sid)
+
+
+def main() -> None:
+    daily = pd.concat([fetch(s) for s in DAILY], axis=1).sort_index()
+    monthly = pd.concat([fetch(s) for s in MONTHLY], axis=1).sort_index()
+    daily.index.name = monthly.index.name = "date"
+    daily.to_csv(DATA / "fred_daily.csv", float_format="%.4f")
+    monthly.to_csv(DATA / "fred_monthly.csv", float_format="%.4f")
+    update_manifest("fred", {
+        "source": "https://fred.stlouisfed.org (fredgraph CSV)",
+        "last_obs": {c: str(daily[c].dropna().index.max().date()) for c in DAILY}
+                    | {c: str(monthly[c].dropna().index.max().date()) for c in MONTHLY},
+        "n_daily": int(len(daily)), "n_monthly": int(len(monthly)),
+    })
+    print(f"fred daily {daily.shape} monthly {monthly.shape}")
+
+
+if __name__ == "__main__":
+    main()
