@@ -38,6 +38,7 @@ jobs:
         run: python scripts/fetch_fundamentals.py
 
       - name: Macro history (FRED)
+        continue-on-error: true   # never block prices/SEC; the previous FRED files are kept
         run: python scripts/fetch_fred.py
 
       - name: Commit data

@@ -9,6 +9,8 @@ from __future__ import annotations
 
 from io import StringIO
 
+import time
+
 import pandas as pd
 import requests
 
@@ -19,9 +21,24 @@ DAILY = ["T10Y3M", "BAA10Y", "SP500"]
 MONTHLY = ["SAHMREALTIME"]
 
 
+BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+              "Chrome/124.0 Safari/537.36")
+
+
 def fetch(sid: str) -> pd.Series:
-    r = requests.get(URL.format(sid=sid), headers={"User-Agent": WEB_UA}, timeout=60)
-    r.raise_for_status()
+    last = None
+    for attempt in range(3):
+        try:
+            r = requests.get(URL.format(sid=sid), headers={"User-Agent": BROWSER_UA, "Accept": "text/csv"},
+                             timeout=(15, 120))
+            r.raise_for_status()
+            break
+        except requests.RequestException as exc:  # FRED sometimes throttles cloud runners
+            last = exc
+            print(f"{sid} attempt {attempt + 1} failed: {exc}")
+            time.sleep(20 * (attempt + 1))
+    else:
+        raise last
     df = pd.read_csv(StringIO(r.text))
     date_col = df.columns[0]
     s = pd.to_numeric(df[sid], errors="coerce")  # FRED uses "." or "" for missing days
