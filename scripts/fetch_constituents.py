@@ -15,6 +15,7 @@ import requests
 from common import DATA, WEB_UA, update_manifest
 
 URL = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+CHANGES_URL = "https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500"  # change log moved here
 
 
 def main() -> None:
@@ -39,8 +40,9 @@ def main() -> None:
     n_changes, oldest, chg_error = 0, None, None
     try:
         chg = None
-        try:  # the change log is the table with id="changes" on the Wikipedia page
-            chg = pd.read_html(StringIO(html), attrs={"id": "changes"})[0]
+        try:  # the change log is the table id="changes", now on its own Wikipedia page
+            html_c = requests.get(CHANGES_URL, headers={"User-Agent": WEB_UA}, timeout=60).text
+            chg = pd.read_html(StringIO(html_c), attrs={"id": "changes"})[0]
         except ValueError:
             for t in tables[1:]:
                 flat = " ".join(" ".join(map(str, c)) if isinstance(c, tuple) else str(c) for c in t.columns).lower()
@@ -53,9 +55,11 @@ def main() -> None:
         print("changes table columns:", list(chg.columns))
         # Wikipedia layout: Date | Added ticker | Added security | Removed ticker | Removed security | Reason
         names = ["effective_date", "added_ticker", "added_name", "removed_ticker", "removed_name", "reason"]
-        chg = chg.iloc[:, :len(names)]
+        chg = chg.iloc[:, :len(names)].copy()
         chg.columns = names[:chg.shape[1]]
-        chg["effective_date"] = pd.to_datetime(chg["effective_date"], errors="coerce").dt.date
+        chg["effective_date"] = pd.to_datetime(chg["effective_date"], errors="coerce", format="mixed").dt.date
+        for c in ["added_ticker", "removed_ticker"]:
+            chg[c] = chg[c].astype("string").str.strip().replace({"": pd.NA, "nan": pd.NA})
         chg.to_csv(DATA / "constituent_changes.csv", index=False)
         n_changes, oldest = int(len(chg)), str(chg["effective_date"].min())
     except Exception as exc:
