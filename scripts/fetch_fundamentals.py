@@ -25,6 +25,7 @@ CONCEPTS = {
     "RevenueFromContractWithCustomerExcludingAssessedTax": "us-gaap",
     "RevenueFromContractWithCustomerIncludingAssessedTax": "us-gaap",
     "SalesRevenueNet": "us-gaap",
+    "RevenuesNetOfInterestExpense": "us-gaap",
     "CostOfRevenue": "us-gaap",
     "CostOfGoodsAndServicesSold": "us-gaap",
     "GrossProfit": "us-gaap",
