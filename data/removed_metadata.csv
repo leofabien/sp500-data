@@ -92,8 +92,8 @@ LVLT,Level 3 Communications,2017-10-13,LVLT,False,,,,False
 BCR,CR Bard,2018-01-03,BCR,False,,,,False
 SNI,Scripps Networks Interactive,2018-03-07,SNI,False,,,,False
 SIG,Signet Jewelers,2018-03-19,SIG,True,0000832988,5944,Retail-Jewelry Stores,True
-PDCO,Patterson Companies,2018-03-19,PDCO,False,,,,False
 CHK,Chesapeake Energy,2018-03-19,CHK,False,,,,False
+PDCO,Patterson Companies,2018-03-19,PDCO,False,,,,False
 CSRA,CSRA,2018-04-04,CSRA,True,,,,False
 WYN,Wyndham Worldwide,2018-05-31,WYN,False,,,,False
 NAVI,Navient,2018-06-05,NAVI,True,0002152623,6211,"Security Brokers, Dealers & Flotation Companies",True
@@ -108,8 +108,8 @@ ANDV,Andeavor,2018-10-01,ANDV,False,,,,False
 EVHC,Envision Healthcare,2018-10-11,EVHC,False,,,,False
 CA,CA Technologies,2018-11-06,CA,False,,,,False
 COL,Rockwell Collins,2018-12-03,COL,False,,,,False
-AET,Aetna,2018-12-03,AET,False,,,,False
 SRCL,Stericycle,2018-12-03,SRCL,False,,,,False
+AET,Aetna,2018-12-03,AET,False,,,,False
 ESRX,Express Scripts,2018-12-24,ESRX,False,,,,False
 SCG,SCANA,2019-01-02,SCG,False,,,,False
 NFX,Newfield Exploration,2019-02-15,NFX,True,,,,False
@@ -117,8 +117,8 @@ GT,The Goodyear Tire & Rubber Company,2019-02-27,GT,True,0000042582,3011,Tires &
 TFCF,21st Century Fox,2019-03-20,TFCF,False,,,,False
 TFCFA,21st Century Fox,2019-03-20,TFCFA,False,,,,False
 BHF,Brighthouse Financial,2019-04-02,BHF,True,0001685040,6311,Life Insurance,True
-FLR,Fluor Corporation,2019-06-03,FLR,True,0001124198,1600,Heavy Construction Other Than Bldg Const - Contractors,True
 DWDP,DuPont,2019-06-03,DWDP,False,,,,False
+FLR,Fluor Corporation,2019-06-03,FLR,True,0001124198,1600,Heavy Construction Other Than Bldg Const - Contractors,True
 MAT,Mattel,2019-06-07,MAT,True,0000063276,3942,Dolls & Stuffed Toys,True
 BMS,Bemis,2019-06-11,BMS,False,,,,False
 LLL,L3 Technologies,2019-07-01,LLL,False,,,,False
@@ -163,9 +163,9 @@ FLIR,FLIR Systems,2021-05-14,FLIR,False,,,,False
 HFC,HollyFrontier,2021-06-04,HFC,False,,,,False
 ALXN,Alexion Pharmaceuticals,2021-07-21,ALXN,False,,,,False
 MXIM,Maxim Integrated,2021-08-30,MXIM,False,,,,False
-NOV,Nov,2021-09-20,NOV,True,0001021860,3533,Oil & Gas Field Machinery & Equipment,True
 UNM,Unum,2021-09-20,UNM,True,0000005513,6321,Accident & Health Insurance,True
 PRGO,Perrigo,2021-09-20,PRGO,True,0001585364,2834,Pharmaceutical Preparations,True
+NOV,Nov,2021-09-20,NOV,True,0001021860,3533,Oil & Gas Field Machinery & Equipment,True
 KSU,Kansas City Southern,2021-12-14,KSU,False,,,,False
 WU,Western Union,2021-12-20,WU,True,0001365135,7389,"Services-Business Services, NEC",True
 HBI,Hanesbrands,2021-12-20,HBI,False,,,,False
@@ -175,12 +175,12 @@ GPS,Gap,2022-02-03,GPS,False,,,,False
 XLNX,Xilinx,2022-02-15,XLNX,False,,,,False
 INFO,IHS Markit,2022-03-02,INFO,True,,,,False
 PBCT,People's United Financial,2022-04-04,PBCT,False,,,,False
-DISCA,"Discovery, Inc.",2022-04-11,DISCA,False,,,,False
 DISCK,"Discovery, Inc.",2022-04-11,DISCK,False,,,,False
+DISCA,"Discovery, Inc.",2022-04-11,DISCA,False,,,,False
 CERN,Cerner,2022-06-08,CERN,False,,,,False
-IPGP,IPG Photonics,2022-06-21,IPGP,True,0001111928,3674,Semiconductors & Related Devices,True
-UAA,Under Armour (Class A),2022-06-21,UAA,True,0001336917,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,True
 UA,Under Armour (Class C),2022-06-21,UA,True,0001336917,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,True
+UAA,Under Armour (Class A),2022-06-21,UAA,True,0001336917,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,True
+IPGP,IPG Photonics,2022-06-21,IPGP,True,0001111928,3674,Semiconductors & Related Devices,True
 PENN,Penn Entertainment,2022-09-19,PENN,True,0000921738,7011,Hotels & Motels,True
 PVH,PVH,2022-09-19,PVH,True,0000078239,2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",True
 DRE,Duke Realty,2022-10-03,DRE,False,,,,False
@@ -191,14 +191,14 @@ MBC,MasterBrand,2022-12-19,MBC,True,0001941365,2511,"Wood Household Furniture, (
 FBHS,Fortune Brands Home & Security,2022-12-19,FBHS,False,,,,False
 ABMD,Abiomed,2022-12-22,ABMD,False,,,,False
 VNO,Vornado Realty Trust,2023-01-05,VNO,True,0000899689,6798,Real Estate Investment Trusts,True
-SBNY,Signature Bank,2023-03-15,SBNY,True,,,,False
 SIVB,SVB Financial Group,2023-03-15,SIVB,False,,,,False
+SBNY,Signature Bank,2023-03-15,SBNY,True,,,,False
 LUMN,Lumen Technologies,2023-03-20,LUMN,True,0000018926,4813,Telephone Communications (No Radiotelephone),True
 FRC,First Republic Bank,2023-05-04,FRC,False,,,,False
 DISH,Dish Network,2023-06-20,DISH,False,,,,False
 AAP,Advance Auto Parts,2023-08-25,AAP,True,0001158449,5531,Retail-Auto & Home Supply Stores,True
-NWL,Newell Brands,2023-09-18,NWL,True,0000814453,3089,"Plastics Products, NEC",True
 LNC,Lincoln National Corporation,2023-09-18,LNC,True,0000059558,6311,Life Insurance,True
+NWL,Newell Brands,2023-09-18,NWL,True,0000814453,3089,"Plastics Products, NEC",True
 DXC,DXC Technology,2023-10-03,DXC,True,0001688568,7374,Services-Computer Processing & Data Preparation,True
 ATVI,Activision Blizzard,2023-10-18,ATVI,False,,,,False
 OGN,Organon & Co.,2023-10-18,OGN,True,0001821825,2834,Pharmaceutical Preparations,True
@@ -210,16 +210,16 @@ WHR,Whirlpool Corporation,2024-03-18,WHR,True,0000106640,3630,Household Applianc
 VFC,VF Corporation,2024-04-03,VFC,True,0000103379,2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",True
 XRAY,Dentsply Sirona,2024-04-03,XRAY,True,0000818479,3843,Dental Equipment & Supplies,True
 PXD,Pioneer Natural Resources,2024-05-08,PXD,False,,,,False
-CMA,Comerica,2024-06-24,CMA,False,,,,False
 RHI,Robert Half,2024-06-24,RHI,True,0000315213,7363,Services-Help Supply Services,True
+CMA,Comerica,2024-06-24,CMA,False,,,,False
 BIO,Bio-Rad Laboratories,2024-09-23,BIO,True,0000012208,3826,Laboratory Analytical Instruments,True
 ETSY,Etsy,2024-09-23,ETSY,True,0001370637,7389,"Services-Business Services, NEC",True
 AAL,American Airlines Group,2024-09-23,AAL,True,0000006201,4512,"Air Transportation, Scheduled",True
 BBWI,"Bath & Body Works, Inc.",2024-10-01,BBWI,True,0000701985,5990,"Retail-Retail Stores, NEC",True
 MRO,Marathon Oil,2024-11-26,MRO,False,,,,False
+QRVO,Qorvo,2024-12-23,QRVO,False,,,,False
 CTLT,Catalent,2024-12-23,CTLT,False,,,,False
 AMTM,Amentum,2024-12-23,AMTM,True,0002011286,7389,"Services-Business Services, NEC",True
-QRVO,Qorvo,2024-12-23,QRVO,False,,,,False
 FMC,FMC Corporation,2025-03-24,FMC,True,0000037785,2800,Chemicals & Allied Products,True
 CE,Celanese,2025-03-24,CE,True,0001306830,2820,"Plastic Material, Synth Resin/Rubber, Cellulos (No Glass)",True
 TFX,Teleflex,2025-03-24,TFX,True,0000096943,3841,Surgical & Medical Instruments & Apparatus,True
@@ -240,10 +240,10 @@ MHK,Mohawk Industries,2025-12-22,MHK,True,0000851968,2273,Carpets & Rugs,True
 SOLS,Solstice Advanced Materials,2025-12-22,SOLS,True,0002064953,2800,Chemicals & Allied Products,True
 LKQ,LKQ Corporation,2025-12-22,LKQ,True,0001065696,5010,Wholesale-Motor Vehicles & Motor Vehicle Parts & Supplies,True
 DAY,Dayforce,2026-02-09,DAY,False,,,,False
-MTCH,Match Group,2026-03-23,MTCH,True,0000891103,7370,"Services-Computer Programming, Data Processing, Etc.",True
-MOH,Molina Healthcare,2026-03-23,MOH,True,0001179929,6324,Hospital & Medical Service Plans,True
 PAYC,Paycom,2026-03-23,PAYC,True,0001590955,7372,Services-Prepackaged Software,True
 LW,Lamb Weston,2026-03-23,LW,True,0001679273,2030,"Canned, Frozen & Preservd Fruit, Veg & Food Specialties",True
+MOH,Molina Healthcare,2026-03-23,MOH,True,0001179929,6324,Hospital & Medical Service Plans,True
+MTCH,Match Group,2026-03-23,MTCH,True,0000891103,7370,"Services-Computer Programming, Data Processing, Etc.",True
 HOLX,Hologic,2026-04-09,HOLX,False,,,,False
 CTRA,Coterra Energy,2026-05-07,CTRA,False,,,,False
 EPAM,EPAM Systems,2026-06-02,EPAM,True,0001352010,7371,Services-Computer Programming Services,True
@@ -258,3 +258,5 @@ TAP,Molson Coors,2026-09-21,TAP,True,0000024545,2082,Malt Beverages,True
 CTVA,Corteva,2026-10-06,CTVA,True,0001755672,0100,Agricultural Production-Crops,True
 WBD,Warner Bros. Discovery,2026-10-06,WBD,False,,,,False
 KVUE,Kenvue,2026-10-30,KVUE,False,,,,False
+AES,AES Corporation,2026-12-02,AES,False,0000874761,4991,Cogeneration Services & Small Power Producers,True
+TECH,Bio-Techne,2026-12-04,TECH,False,0000842023,2836,"Biological Products, (No Diagnostic Substances)",True
