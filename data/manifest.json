@@ -1,7 +1,7 @@
 {
   "constituents": {
     "changes_error": null,
-    "generated_at_utc": "2026-12-10T23:43:20Z",
+    "generated_at_utc": "2026-12-11T23:31:00Z",
     "n_changes": 416,
     "n_constituents": 503,
     "n_sectors": 11,
@@ -9,14 +9,14 @@
     "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
   },
   "fred": {
-    "generated_at_utc": "2026-12-09T23:48:30Z",
+    "generated_at_utc": "2026-12-11T23:47:11Z",
     "last_obs": {
-      "BAA10Y": "2026-12-08",
+      "BAA10Y": "2026-12-10",
       "SAHMREALTIME": "2026-11-01",
-      "SP500": "2026-12-08",
-      "T10Y3M": "2026-12-09"
+      "SP500": "2026-12-10",
+      "T10Y3M": "2026-12-11"
     },
-    "n_daily": 4254,
+    "n_daily": 4256,
     "n_monthly": 202,
     "source": "FRED API"
   },
@@ -51,9 +51,9 @@
     },
     "earliest_filed": "2009-04-15",
     "failed_tickers": [],
-    "generated_at_utc": "2026-12-10T23:51:58Z",
-    "latest_filed": "2026-12-10",
-    "n_rows": 1269594,
+    "generated_at_utc": "2026-12-11T23:39:11Z",
+    "latest_filed": "2026-12-11",
+    "n_rows": 1269731,
     "n_tickers_ok": 503,
     "predecessor_ciks": {
       "XOM": [
@@ -78,21 +78,21 @@
     ],
     "source": "SEC EDGAR XBRL companyfacts API"
   },
-  "last_updated_utc": "2026-12-11T00:00:18Z",
+  "last_updated_utc": "2026-12-11T23:47:11Z",
   "prices": {
     "failed_tickers": [],
     "first_date": "2013-01-02",
-    "generated_at_utc": "2026-12-10T23:48:24Z",
-    "last_date": "2026-12-10",
-    "n_dates": 3507,
-    "n_split_events": 1496,
+    "generated_at_utc": "2026-12-11T23:35:04Z",
+    "last_date": "2026-12-11",
+    "n_dates": 3508,
+    "n_split_events": 1505,
     "n_tickers_ok": 505,
     "n_tickers_requested": 505,
     "source": "Yahoo Finance via yfinance",
     "start": "2013-01-01"
   },
   "removed": {
-    "generated_at_utc": "2026-12-11T00:00:18Z",
+    "generated_at_utc": "2026-12-11T23:47:09Z",
     "n_removed": 261,
     "since": "2014-01-01",
     "with_both": 108,
