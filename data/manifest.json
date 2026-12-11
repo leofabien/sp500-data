@@ -1,7 +1,7 @@
 {
   "constituents": {
     "changes_error": null,
-    "generated_at_utc": "2026-12-09T23:33:01Z",
+    "generated_at_utc": "2026-12-10T23:43:20Z",
     "n_changes": 416,
     "n_constituents": 503,
     "n_sectors": 11,
@@ -51,9 +51,9 @@
     },
     "earliest_filed": "2009-04-15",
     "failed_tickers": [],
-    "generated_at_utc": "2026-12-09T23:40:49Z",
-    "latest_filed": "2026-12-09",
-    "n_rows": 1269549,
+    "generated_at_utc": "2026-12-10T23:51:58Z",
+    "latest_filed": "2026-12-10",
+    "n_rows": 1269594,
     "n_tickers_ok": 503,
     "predecessor_ciks": {
       "XOM": [
@@ -78,21 +78,21 @@
     ],
     "source": "SEC EDGAR XBRL companyfacts API"
   },
-  "last_updated_utc": "2026-12-09T23:48:30Z",
+  "last_updated_utc": "2026-12-11T00:00:18Z",
   "prices": {
     "failed_tickers": [],
     "first_date": "2013-01-02",
-    "generated_at_utc": "2026-12-09T23:37:15Z",
-    "last_date": "2026-12-09",
-    "n_dates": 3506,
-    "n_split_events": 1479,
+    "generated_at_utc": "2026-12-10T23:48:24Z",
+    "last_date": "2026-12-10",
+    "n_dates": 3507,
+    "n_split_events": 1496,
     "n_tickers_ok": 505,
     "n_tickers_requested": 505,
     "source": "Yahoo Finance via yfinance",
     "start": "2013-01-01"
   },
   "removed": {
-    "generated_at_utc": "2026-12-09T23:48:29Z",
+    "generated_at_utc": "2026-12-11T00:00:18Z",
     "n_removed": 261,
     "since": "2014-01-01",
     "with_both": 108,
